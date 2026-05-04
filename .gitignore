@@ -1,0 +1,11 @@
+target/
+*.log
+*.class
+.env
+
+# Database files
+*.mv.db
+*.trace.db
+
+# H2 database folder
+data/
